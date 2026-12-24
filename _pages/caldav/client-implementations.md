@@ -17,6 +17,7 @@ Known CalDAV client implementations and applications.
 - **GNOME Evolution** — Linux calendar/email client with native CalDAV.
 - **KDE Kontact / KOrganizer** — Linux calendar with CalDAV support.
 - **DigiCal** (Android) — Calendar app with CalDAV sync.
+- **Deckloud Calendar** (iOS, iPadOS, Android, macOS, Windows, Linux) — Calendar and tasks app with CalDAV sync and offline edits.
 
 ## Web Applications
 
